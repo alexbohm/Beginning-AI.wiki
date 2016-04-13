@@ -1,4 +1,5 @@
 Our network to-do list.  
+----  
 Make connections.py  
 Add documentation to connections.py so that changes and new learned things can be saved between builds  
 Expand database  
