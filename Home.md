@@ -1,1 +1,1 @@
-A beginning AI written ab and athenuslabs. Using txt files, we can compile the English language and make random sentences using the very fun Sen_Gen.py. A pseudo-neural-network will be added to better make conversations.
+A beginning AI written by ab and llrastegar. Using txt files, we can compile the English language and make random sentences using the very fun Sen_Gen.py. A pseudo-neural-network will be added to better make conversations.
