@@ -3,10 +3,10 @@ Our network to-do list.
 
 Neural Network:
 
-`Follow function (going from word to word through links)`
+`Follow function (going from word to word through links of sorts)`
 
 
-`Charge-reduction function (similar to an action potential traveling a network)`
+`Sentence Structure follow function: The follow function looks for specific types of words to add to path`
 
 
 `Sub-Net/Mega-Net classification for easy local associations per node`
